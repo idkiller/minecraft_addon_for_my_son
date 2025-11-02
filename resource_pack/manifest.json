@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Halloween ShrinkWorld RP",
+    "description": "Textures & names for Halloween items.",
+    "uuid": "a16c3145-f75b-44cf-a00a-a472dce15431",
+    "version": [1, 0, 1],
+    "min_engine_version": [1, 16, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "0556151a-6a04-4ea7-bbd6-88478fa6645c",
+      "version": [1, 0, 1]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d3d670af-e2f7-475a-8f27-426c8ad69840",
+      "version": [1, 0, 1]
+    }
+  ]
+}

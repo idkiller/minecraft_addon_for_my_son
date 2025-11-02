@@ -1,0 +1,36 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Halloween ShrinkWorld BP",
+    "description": "World border shrink, Halloween chest loot, armor & sword effects.",
+    "uuid": "d3d670af-e2f7-475a-8f27-426c8ad69840",
+    "version": [1, 0, 1],
+    "min_engine_version": [1, 21, 50]
+  },
+  "modules": [
+    {
+      "description": "activation data",
+      "type": "data",
+      "uuid": "84657e70-c64d-42a7-a97f-2c40f4bdb3bf",
+      "version": [1, 0, 1]
+    },
+    {
+      "description": "script for halloween",
+      "type": "script",
+      "uuid": "a2ab6937-5991-458b-ae92-7a4ac8ac6b6f",
+      "version": [1, 0, 1],
+      "language": "Javascript",
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "a16c3145-f75b-44cf-a00a-a472dce15431",
+      "version": [1, 0, 1]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0"
+    }
+  ]
+}

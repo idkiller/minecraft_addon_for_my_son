@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "halloween:boots"
+    },
+    "tags": [ "crafting_table" ],
+    "key": {
+      "P": {
+        "item": "minecraft:pumpkin"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "pattern": [
+      "C C",
+      "C P"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:pumpkin"
+      }
+    ],
+    "result": {
+      "item": "halloween:boots"
+    }
+  }
+}
